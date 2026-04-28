@@ -20,5 +20,13 @@ Se trata de un CRUD sencillo hecho con Laravel y Composer
 <img width="570" height="391" alt="image" src="https://github.com/user-attachments/assets/8d9fffaf-2adf-48e2-86c0-bb404cae7328" />
 <img width="641" height="371" alt="image" src="https://github.com/user-attachments/assets/4a4c0d1c-f066-4a20-b11a-b35864e76e62" />
 
+## Comandos más utilizados
+
+- **Composer require Ibex/crud-generator --dev** : permite generar todas las migraciones, vistas, rutas, de manera automática. Es el nombre del paquete que crea todo lo necesario para el CRUD.
+
+- **php artisan make:crud products** : Es un comando personalizado que proviene de la dependencia de Ibex/crud generator. "products" vendría siendo el recurso, o tabla de la base, para el cual se deben generar las cosas del CRUD.
+
+-  **php artisan serve** : Es el comando que inicializa las operaciones de funcionamiento del servidor y del sistema que contiene el CRUD. Para ello, los servidores deben estar ejecutándose.
+
 
 
